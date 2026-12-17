@@ -44,16 +44,10 @@ We get, CF = (1.59*103*10-7) / 15.9*103
 = 0.01μF
 
 
-### INTEGRATOR CIRCUIT DIAGRAM
+### INTEGRATOR CIRCUIT DIAGRAM TABULATION:
 
 <img width="940" height="478" alt="image" src="https://github.com/user-attachments/assets/9b266103-e1da-4f93-b7a5-916e523fd14b" />
-
-### TABULATION:
-
-| Wave Type   | Input Amplitude (V) | Input Time Period (ms) | Input Frequency (Hz) | Output Amplitude (V) | Output Time Period (ms) | Output Frequency (Hz) |
-|-------------|---------------------|-------------------------|----------------------|----------------------|--------------------------|-----------------------|
-| Sine Wave   |                     |                         |                      |                      |                          |                       |
-| Square Wave |                     |                         |                      |                      |                          |                       |
+<img width="900" height="1600" alt="image" src="https://github.com/user-attachments/assets/37805a52-eef7-49c5-b341-6b16a6c0e3dd" />
 
 
 ### MODEL GRAPH
@@ -61,20 +55,20 @@ We get, CF = (1.59*103*10-7) / 15.9*103
 <img width="644" height="330" alt="image" src="https://github.com/user-attachments/assets/bff30b0a-c276-4bd8-8798-230a3bebd0b4" />
 
 <img width="940" height="558" alt="image" src="https://github.com/user-attachments/assets/c061b815-c3f3-4d69-874d-a539c1bdf779" />
+<img width="900" height="1600" alt="image" src="https://github.com/user-attachments/assets/76e6e33f-a1e6-4e4a-b16b-37565fff4316" />
 
-### DIFFERENTIATOR CIRCUIT DIAGRAM
+
+### DIFFERENTIATOR CIRCUIT DIAGRAM TABULATION:
 
 <img width="673" height="356" alt="image" src="https://github.com/user-attachments/assets/677abdb4-c856-4d60-a6cf-d48b23a6e4a3" />
 
-### TABULATION:
 
-| Wave Type   | Input Amplitude (V) | Input Time Period (ms) | Input Frequency (Hz) | Output Amplitude (V) | Output Time Period (ms) | Output Frequency (Hz) |
-|-------------|---------------------|-------------------------|----------------------|----------------------|--------------------------|-----------------------|
-| Sine Wave   |                     |                         |                      |                      |                          |                       |
-| Square Wave |                     |                         |                      |                      |                          |                       |
+<img width="900" height="1600" alt="image" src="https://github.com/user-attachments/assets/6515b774-fe97-4426-9971-235eb3c2b5df" />
 
 ### MODEL GRAPH
 <img width="940" height="1080" alt="image" src="https://github.com/user-attachments/assets/079984a9-bc54-4b2a-b4ee-e15aaf81e312" />
+<img width="900" height="1600" alt="image" src="https://github.com/user-attachments/assets/1ce240a2-c4ee-4242-9b09-8b4031c83216" />
+
 
 ### PROCEDURE
 1.	Connections are given as per the circuit diagram
