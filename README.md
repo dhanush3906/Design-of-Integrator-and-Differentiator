@@ -50,12 +50,15 @@ We get, CF = (1.59*103*10-7) / 15.9*103
 <img width="900" height="1600" alt="image" src="https://github.com/user-attachments/assets/37805a52-eef7-49c5-b341-6b16a6c0e3dd" />
 
 
+
 ### MODEL GRAPH
 
 <img width="644" height="330" alt="image" src="https://github.com/user-attachments/assets/bff30b0a-c276-4bd8-8798-230a3bebd0b4" />
 
 <img width="940" height="558" alt="image" src="https://github.com/user-attachments/assets/c061b815-c3f3-4d69-874d-a539c1bdf779" />
 <img width="900" height="1600" alt="image" src="https://github.com/user-attachments/assets/76e6e33f-a1e6-4e4a-b16b-37565fff4316" />
+<img width="900" height="1600" alt="image" src="https://github.com/user-attachments/assets/23e1c59b-4d88-4b8f-87a6-c3cb7645b7c1" />
+
 
 
 ### DIFFERENTIATOR CIRCUIT DIAGRAM TABULATION:
@@ -68,6 +71,8 @@ We get, CF = (1.59*103*10-7) / 15.9*103
 ### MODEL GRAPH
 <img width="940" height="1080" alt="image" src="https://github.com/user-attachments/assets/079984a9-bc54-4b2a-b4ee-e15aaf81e312" />
 <img width="900" height="1600" alt="image" src="https://github.com/user-attachments/assets/1ce240a2-c4ee-4242-9b09-8b4031c83216" />
+<img width="900" height="1600" alt="image" src="https://github.com/user-attachments/assets/2ce46260-d089-4383-b14f-85597618255d" />
+
 
 
 ### PROCEDURE
